@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "BinDay API",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": ["run", "--project", "BinDay.Api", "--launch-profile", "http"],
+      "port": 5000
+    }
+  ]
+}

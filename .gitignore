@@ -1,0 +1,16 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+appsettings.Development.json
+
+# Node / React
+node_modules/
+dist/
+.DS_Store
+
+# Playwright
+test-results/
+playwright-report/
